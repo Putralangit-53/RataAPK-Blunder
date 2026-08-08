@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Semua permission berikut hanya benar-benar DIMINTA ke pengguna saat
+         runtime kalau dipilih lewat konfigurasi (lihat MainActivity.mintaIzinRuntime).
+         Dideklarasikan semua di sini supaya build satu template ini fleksibel
+         dipakai untuk berbagai kombinasi izin tanpa perlu compile ulang manifest. -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
+    <uses-feature android:name="android.hardware.location" android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.RataAPK"
+        android:usesCleartextTraffic="true">
+
+        <!-- Layar PIN selalu jadi pintu masuk pertama aplikasi -->
+        <activity
+            android:name=".PinActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Splash opsional (dikontrol dari config), tampil sebelum WebView -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="false"
+            android:theme="@style/Theme.RataAPK" />
+
+        <!-- Panel khusus admin: kelola PIN pengguna -->
+        <activity
+            android:name=".AdminActivity"
+            android:exported="false"
+            android:label="@string/admin_panel_title" />
+
+        <!-- Dashboard pembuat APK (native, langsung ke GitHub API), dibuka dari Panel Admin -->
+        <activity
+            android:name=".DashboardActivity"
+            android:exported="false"
+            android:label="@string/dashboard_title" />
+
+        <!-- WebView utama, dibuka setelah PIN benar (admin ataupun pengguna) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+</manifest>

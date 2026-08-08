@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/gh_setup_hint"
+        android:textSize="12sp"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/etGhToken"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/gh_token_hint"
+        android:inputType="textPassword"
+        android:layout_marginBottom="8dp" />
+
+    <EditText
+        android:id="@+id/etGhOwner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/gh_owner_hint"
+        android:layout_marginBottom="8dp" />
+
+    <EditText
+        android:id="@+id/etGhRepo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/gh_repo_hint"
+        android:layout_marginBottom="8dp" />
+
+    <EditText
+        android:id="@+id/etGhBranch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/gh_branch_hint"
+        android:text="main"
+        android:layout_marginBottom="8dp" />
+
+    <EditText
+        android:id="@+id/etGhWorkflow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/gh_workflow_hint"
+        android:text="build-apk-template.yml" />
+
+</LinearLayout>
+</ScrollView>

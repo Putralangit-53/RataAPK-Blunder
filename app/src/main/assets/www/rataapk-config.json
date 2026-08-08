@@ -1,0 +1,9 @@
+{
+  "startUrl": "file:///android_asset/www/index.html",
+  "splash": { "enabled": true, "durationMs": 1200 },
+  "orientation": "portrait",
+  "pullToRefresh": true,
+  "externalLinks": "inapp",
+  "permissions": [],
+  "menu": { "items": [] }
+}

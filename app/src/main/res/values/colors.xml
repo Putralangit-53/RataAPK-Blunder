@@ -1,0 +1,11 @@
+<resources>
+    <color name="rata_primary">#0B3866</color>
+    <color name="rata_primary_dark">#062442</color>
+    <color name="rata_accent">#F9B007</color>
+    <color name="rata_background">#F5F6FA</color>
+    <color name="rata_text_dark">#212121</color>
+    <color name="rata_error">#D32F2F</color>
+    <color name="white">#FFFFFF</color>
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <color name="gray_text">#64748B</color>
+</resources>

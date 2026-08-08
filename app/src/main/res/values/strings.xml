@@ -1,0 +1,92 @@
+<resources>
+    <string name="app_name">RataAPK</string>
+
+    <!-- PinActivity -->
+    <string name="pin_title">Masukkan PIN</string>
+    <string name="pin_subtitle">Masukkan PIN untuk membuka aplikasi</string>
+    <string name="pin_hint">PIN</string>
+    <string name="pin_masuk">Masuk</string>
+    <string name="pin_salah">PIN salah. Coba lagi atau hubungi admin.</string>
+    <string name="pin_hubungi_admin">Lupa / belum punya PIN? Hubungi Admin</string>
+    <string name="pin_hubungi_admin_pesan">Halo Admin, saya butuh PIN baru untuk masuk aplikasi RataAPK.</string>
+
+    <!-- AdminActivity -->
+    <string name="admin_panel_title">Panel Admin</string>
+    <string name="admin_mode_badge">Mode Admin</string>
+    <string name="admin_daftar_pin_title">Daftar PIN Pengguna</string>
+    <string name="admin_pin_baru_hint">PIN pengguna baru (4\u20138 digit)</string>
+    <string name="admin_tambah_pin">Tambah PIN</string>
+    <string name="admin_pin_kosong">Belum ada PIN pengguna. Tambahkan di atas.</string>
+    <string name="admin_hapus_pin_judul">Hapus PIN?</string>
+    <string name="admin_hapus_pin_pesan">Pengguna dengan PIN %1$s tidak akan bisa masuk lagi.</string>
+    <string name="admin_hapus_ya">Hapus</string>
+    <string name="admin_batal">Batal</string>
+    <string name="admin_pin_sudah_ada">PIN tersebut sudah terdaftar.</string>
+    <string name="admin_pin_invalid">PIN harus 4\u20138 digit angka.</string>
+    <string name="admin_pin_tidak_boleh_sama_admin">PIN pengguna tidak boleh sama dengan PIN admin.</string>
+    <string name="admin_buka_aplikasi">Buka Aplikasi (Mode Admin)</string>
+    <string name="admin_keluar">Keluar</string>
+    <string name="admin_buka_dashboard">🛠 Buka Dashboard Pembuat App</string>
+    <string name="admin_ganti_server">Ganti Pengaturan GitHub</string>
+
+    <!-- DashboardActivity (form builder native, langsung ke GitHub API) -->
+    <string name="dashboard_title">Dashboard RataAPK</string>
+    <string name="gh_setup_judul">Pengaturan GitHub</string>
+    <string name="gh_setup_hint">Diisi sekali saja. Token dibuat dari GitHub: Settings \u2192 Developer settings \u2192 Personal access tokens (beri akses \"repo\" dan \"workflow\").</string>
+    <string name="gh_token_hint">Personal Access Token (ghp_...)</string>
+    <string name="gh_owner_hint">Username GitHub (mis. putralangit53)</string>
+    <string name="gh_repo_hint">Nama repo (mis. RataAPK)</string>
+    <string name="gh_branch_hint">Branch (default: main)</string>
+    <string name="gh_workflow_hint">Nama file workflow (default: build-apk-template.yml)</string>
+    <string name="gh_simpan">Simpan</string>
+    <string name="gh_batal">Batal</string>
+    <string name="gh_kosong">Token, username, dan nama repo wajib diisi.</string>
+    <string name="gh_mengecek">Mengecek akses ke GitHub\u2026</string>
+    <string name="dashboard_izin_install_judul">Izinkan Instal dari Sumber Ini</string>
+    <string name="dashboard_izin_install_pesan">Untuk memasang APK hasil build, izinkan RataAPK menginstal aplikasi dari pengaturan berikut.</string>
+
+    <!-- Form field labels -->
+    <string name="f_nama_app">Nama Aplikasi (tampil di HP pengguna)</string>
+    <string name="f_package_name">Package Name</string>
+    <string name="f_version_name">Version Name</string>
+    <string name="f_version_code">Version Code</string>
+    <string name="f_splash_aktif">Tampilkan Splash Screen</string>
+    <string name="f_splash_durasi">Durasi Splash (ms)</string>
+    <string name="f_orientasi">Orientasi Layar</string>
+    <string name="f_pull_refresh">Aktifkan Pull to Refresh</string>
+    <string name="f_link_eksternal">Link ke Domain Lain</string>
+    <string name="f_perm_camera">Kamera</string>
+    <string name="f_perm_mic">Mikrofon</string>
+    <string name="f_perm_location">Lokasi</string>
+    <string name="f_perm_storage">Penyimpanan</string>
+    <string name="f_perm_notif">Notifikasi</string>
+    <string name="f_tambah_menu">+ Tambah Menu</string>
+    <string name="f_pilih_website">📁 Pilih File Website (.zip)</string>
+    <string name="f_belum_pilih_file">Belum ada file dipilih.</string>
+    <string name="f_jenis_build">Jenis Build</string>
+    <string name="f_build_apk">🚀 Build APK</string>
+    <string name="f_pasang_apk">📲 Pasang APK</string>
+    <string name="f_hapus_menu">Hapus</string>
+    <string name="f_label_menu_hint">Label (mis. Beranda)</string>
+    <string name="f_url_menu_hint">https://...</string>
+
+    <!-- Log status pesan proses build -->
+    <string name="log_validasi_gagal">Lengkapi Nama Aplikasi &amp; Package Name dulu.</string>
+    <string name="log_upload_website">Mengunggah website ke GitHub\u2026</string>
+    <string name="log_memicu_build">Memicu build di GitHub Actions\u2026</string>
+    <string name="log_menunggu_run">Menunggu proses build dimulai\u2026</string>
+    <string name="log_run_tidak_ketemu">Build terpicu tapi belum ketemu run-nya. Cek tab Actions di GitHub secara manual.</string>
+    <string name="log_status_queued">Antre di GitHub Actions\u2026</string>
+    <string name="log_status_progress">Sedang build (compile Android)\u2026 biasanya 1\u20133 menit.</string>
+    <string name="log_sukses">✅ Build sukses! Mengunduh APK\u2026</string>
+    <string name="log_gagal">❌ Build gagal. Cek detail di: %1$s</string>
+    <string name="log_apk_siap">✅ APK siap. Tekan tombol Pasang APK di bawah.</string>
+    <string name="log_error">Terjadi error: %1$s</string>
+
+    <!-- MainActivity -->
+    <string name="main_menu_kelola_pin">Kelola PIN Pengguna</string>
+    <string name="main_menu_keluar">Keluar / Ganti PIN</string>
+
+    <!-- Footer -->
+    <string name="footer_credit">© By Yusup - Putra Langit Technology 2026</string>
+</resources>

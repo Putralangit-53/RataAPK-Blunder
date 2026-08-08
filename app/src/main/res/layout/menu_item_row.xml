@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:layout_marginBottom="6dp">
+
+    <EditText
+        android:id="@+id/etMenuLabel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:hint="@string/f_label_menu_hint"
+        android:textSize="12.5sp"
+        android:layout_marginEnd="4dp" />
+
+    <EditText
+        android:id="@+id/etMenuUrl"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:hint="@string/f_url_menu_hint"
+        android:textSize="12.5sp"
+        android:layout_marginEnd="4dp" />
+
+    <TextView
+        android:id="@+id/btnDeleteMenuItem"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="✕"
+        android:textColor="@color/rata_error"
+        android:textStyle="bold"
+        android:padding="8dp" />
+
+</LinearLayout>
